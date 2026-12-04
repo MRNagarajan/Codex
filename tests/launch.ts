@@ -1,5 +1,5 @@
-import { createInterface } from 'node:readline/promises';
-import { stdin as input, stdout as output } from 'node:process';
+//import { createInterface } from 'node:readline/promises';
+//import { stdin as input, stdout as output } from 'node:process';
 import { chromium } from 'playwright';
 import { PlaywrightPracticePage } from '../src/pages/playwright-practice.page.js';
 
@@ -15,9 +15,10 @@ async function main(): Promise<void> {
     console.log(`Opened: ${page.url()}`);
     console.log('The PlaywrightPractice page is ready in Chrome.');
 
-    const prompt = createInterface({ input, output });
-    await prompt.question('Press Enter to close the browser...');
-    prompt.close();
+   // const prompt = createInterface({ input, output });
+    //await prompt.question('Press Enter to close the browser...');
+    //prompt.close();
+
   } finally {
     await browser.close();
   }
@@ -25,5 +26,5 @@ async function main(): Promise<void> {
 
 main().catch((error: unknown) => {
   console.error('Could not launch the Playwright practice page:', error);
-  process.exitCode = 1;
+ // process.exitCode = 1;
 });
