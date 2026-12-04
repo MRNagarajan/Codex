@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "tsx tests/launch.ts"
+    "start": "tsx tests/launch.ts",
+    "test": "playwright test"
   },
   "devDependencies": {
     "playwright": "^1.58.0",
